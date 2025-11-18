@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import http from "http";
 import { randomUUID } from "crypto";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";

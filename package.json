@@ -1,9 +1,12 @@
 {
-  "name": "telegram-mcp-server",
+  "name": "@iflow-mcp/telegram-mcp-server",
   "version": "1.0.0",
   "type": "module",
   "description": "MCP server scaffold for Telegram workflows using the official Model Context Protocol SDK",
   "main": "mcp-server.js",
+  "bin": {
+    "telegram-mcp-server": "./mcp-server.js"
+  },
   "scripts": {
     "client": "node mcp-client.js",
     "start": "node mcp-server.js",
